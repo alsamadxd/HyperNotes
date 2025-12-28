@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+    /* background: oklch(88.2% 0.059 254.128); */
+    background: oklch(93.2% 0.032 255.585);
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 100%;
+}
